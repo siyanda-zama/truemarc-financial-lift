@@ -53,7 +53,7 @@ export default function Footer() {
                 ))}
                 <li><a href={waLink()} target="_blank" rel="noopener" onClick={() => track('click_whatsapp', { placement: 'footer' })}><WhatsAppIcon size={16} />WhatsApp</a></li>
                 <li><a href={`mailto:${BUSINESS.email}`}><Mail size={16} aria-hidden="true" />{BUSINESS.email}</a></li>
-                <li><span><MapPin size={16} aria-hidden="true" />{a.line1}, {a.street}, {a.town} {a.postcode}</span></li>
+                <li><span><MapPin size={16} aria-hidden="true" />{a.line1}, {a.street}, {a.town} {a.postcode} ({a.landmark})</span></li>
               </ul>
               <p className="foot__hours">{BUSINESS.hours.map((h) => h.short).join(' · ')}</p>
             </div>

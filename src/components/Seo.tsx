@@ -25,8 +25,8 @@ type Props = {
   modified?: string
 }
 
-export const SHARE_IMAGE = `${SITE_URL}/img/share-2026-11.jpg`
-const SHARE_ALT = `${BUSINESS.name}: Declined for credit? Let's clear your name.`
+export const SHARE_IMAGE = `${SITE_URL}/img/share-2026-12.jpg`
+const SHARE_ALT = `${BUSINESS.name}: Regain control of your finances. Restore your credit standing.`
 
 const abs = (u: string) => (/^https?:\/\//.test(u) ? u : `${SITE_URL}${u.startsWith('/') ? '' : '/'}${u}`)
 

@@ -2,13 +2,14 @@ import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import { GoLink, SecHead } from '@/components/blocks/Blocks'
 import Icon, { WhatsAppIcon } from '@/components/Icon'
-import { SERVICES, waLink } from '@/lib/site'
+import { serviceBySlug, waLink } from '@/lib/site'
 import { track } from '@/lib/leads'
 import AssessLink from './AssessLink'
+import { FEATURED_SERVICES, MORE_SERVICES } from './content'
 
-const CREDIT = SERVICES.filter((s) => s.group === 'credit')
+const MORE = MORE_SERVICES.map((slug) => serviceBySlug(slug)!).filter(Boolean)
 
-/** The 8 credit services as a scannable link list, plus one "not sure?" tile that routes to the assessment. */
+/** The client's four headline services, the rest of the flyer's list as links, and a "not sure?" tile. */
 export default function HomeServices() {
   return (
     <section className="sec home-svc" aria-labelledby="svc-title">
@@ -19,14 +20,14 @@ export default function HomeServices() {
           intro="Choose what sounds like you, or let the free assessment work it out."
         />
         <div className="home-svc__grid">
-          <ul className="home-svc__list">
-            {CREDIT.map((s) => (
-              <li key={s.slug} data-reveal>
+          <ul className="home-svc__list home-svc__list--featured">
+            {FEATURED_SERVICES.map((s) => (
+              <li key={s.name} data-reveal>
                 <Link to={`/services/${s.slug}`} className="home-svc__item">
                   <span className="home-svc__icon"><Icon name={s.icon} size={22} strokeWidth={1.8} /></span>
                   <span className="home-svc__text">
                     <h3>{s.name}</h3>
-                    <p>{s.short}</p>
+                    <p>{s.body}</p>
                   </span>
                   <ArrowRight className="home-svc__arrow" size={20} aria-hidden="true" />
                 </Link>
@@ -48,6 +49,12 @@ export default function HomeServices() {
             </div>
           </aside>
         </div>
+        <nav className="home-svc__more" aria-label="More credit services" data-reveal>
+          <span className="home-svc__more-label">We also handle:</span>
+          {MORE.map((m) => (
+            <Link key={m.slug} to={`/services/${m.slug}`} className="home-svc__chip"><Icon name={m.icon} size={16} strokeWidth={2} />{m.name}</Link>
+          ))}
+        </nav>
         <div className="home-svc__all" data-reveal>
           <GoLink to="/services">All services, including labour relations</GoLink>
         </div>
