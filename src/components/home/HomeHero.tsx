@@ -1,4 +1,4 @@
-import { Phone } from 'lucide-react'
+import { Award, Phone } from 'lucide-react'
 import Assessment from '@/components/assessment/Assessment'
 import { Ring } from '@/components/brand/Brand'
 import { WhatsAppIcon } from '@/components/Icon'
@@ -33,6 +33,10 @@ export default function HomeHero() {
       </div>
 
       <div className="wrap home-hero__grid">
+        <p className="home-hero__welcome hero__fade">
+          <Award size={18} aria-hidden="true" />
+          <span>{HERO.welcome}</span>
+        </p>
         <h1 id="home-title" className="home-hero__title">
           <span className="home-hero__line"><span>{HERO.lines[0]}</span></span>{' '}
           <span className="home-hero__line home-hero__line--accent"><span>{HERO.lines[1]}</span></span>

@@ -93,6 +93,6 @@ export function articleLd({ title, description, path, datePublished, dateModifie
     author: orgRef(),
     publisher: orgRef(),
     inLanguage: 'en-ZA',
-    image: { '@type': 'ImageObject', url: `${SITE_URL}/img/share-2026-11.jpg`, width: 1200, height: 630 },
+    image: { '@type': 'ImageObject', url: `${SITE_URL}/img/share-2026-12.jpg`, width: 1200, height: 630 },
   }
 }

@@ -87,7 +87,8 @@ export function Address({ className = '' }: { className?: string }) {
         {BUSINESS.name}<br />
         {a.line1}<br />
         {a.street}, {a.town} {a.postcode}<br />
-        {a.province}
+        {a.province}<br />
+        <small className="co-address__landmark">{a.landmark}</small>
       </span>
     </address>
   )

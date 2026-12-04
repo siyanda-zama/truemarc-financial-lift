@@ -5,23 +5,26 @@ export const SITE_URL = 'https://truemarc.co.za'
 
 export const BUSINESS = {
   name: 'Truemarc Consultants',
+  claim: 'SA’s No.1 Blacklist Solution Expert',
   short: 'Truemarc',
   tagline: 'impacting lives',
   founded: 2015,
   clientsHelped: '1,000+',
+  // From the client's flyer (Dec 2026): 076 633 9395 for calls, 078 569 6415 on WhatsApp.
   phones: [
-    { label: '061 544 9643', tel: '+27615449643' },
     { label: '076 633 9395', tel: '+27766339395' },
+    { label: '078 569 6415', tel: '+27785696415' },
   ],
-  // Assumed to be the WhatsApp line. Confirm with the client.
-  whatsapp: '27615449643',
-  email: 'admin@truemarc.co.za',
+  whatsapp: '27785696415',
+  whatsappLabel: '078 569 6415',
+  email: 'lindo.mfekayi@truemarc.co.za',
   address: {
     line1: 'Office No E1, 2nd Floor Office Park',
     street: 'Chris Hani Street',
     town: 'Bethal',
     postcode: '2310',
     province: 'Mpumalanga',
+    landmark: 'Between the Post Office and Home Affairs',
     country: 'ZA',
   },
   hours: [

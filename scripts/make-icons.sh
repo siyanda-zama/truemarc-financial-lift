@@ -8,7 +8,7 @@
 # and scripts/icons/contact-sheet.png (look at the 16px and 32px favicons before shipping).
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-SRC="$ROOT/scripts/icons"; P="$ROOT/public"; SHARE_NAME="${SHARE_NAME:-share-2026-11.jpg}"
+SRC="$ROOT/scripts/icons"; P="$ROOT/public"; SHARE_NAME="${SHARE_NAME:-share-2026-12.jpg}"
 C="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"
 W="$(mktemp -d)"; trap 'rm -rf "$W"' EXIT
 cp "$SRC"/favicon.svg "$SRC"/icon.html "$SRC"/share.html "$W"/

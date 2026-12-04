@@ -11,13 +11,14 @@ import { track } from '@/lib/leads'
 import HomeHero from '@/components/home/HomeHero'
 import StoryReport, { storyScene } from '@/components/home/StoryReport'
 import HomeServices from '@/components/home/HomeServices'
+import HomeAbout from '@/components/home/HomeAbout'
 import HomeTalk from '@/components/home/HomeTalk'
 import HomeLearn from '@/components/home/HomeLearn'
 import AssessLink from '@/components/home/AssessLink'
 import { FACTS, FAQS, STEPS } from '@/components/home/content'
 
 const TITLE = 'Credit Repair & Blacklisting Help in South Africa | Truemarc'
-const DESCRIPTION = 'Declined for credit? Truemarc helps South Africans remove judgments and defaults, exit debt review and clear their name. Free assessment, call back in 24 hours.'
+const DESCRIPTION = 'Regain control of your finances. Truemarc helps South Africans clear adverse listings, exit debt review and restore their credit. Free assessment.'
 
 // Hero entrance: headline lines rise out of a mask, the photo settles, the ring draws itself over it.
 // (Lede and contact links use the shared .hero__fade contract in lib/motion.)
@@ -62,6 +63,8 @@ export default function Home() {
           ))}
         </ul>
       </section>
+
+      <HomeAbout />
 
       <StoryReport />
 

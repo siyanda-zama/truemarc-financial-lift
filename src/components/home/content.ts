@@ -2,10 +2,37 @@
 import type { QA } from '@/components/blocks/Blocks'
 import { BUSINESS } from '@/lib/site'
 
+// Client-supplied wording (flyer, Dec 2026).
 export const HERO = {
-  lines: ['Declined for credit?', 'Let’s clear your name.'],
-  lede: `Judgments, defaults, debt review and fraud listings, handled by people who’ve helped ${BUSINESS.clientsHelped} South Africans since ${BUSINESS.founded}.`,
+  welcome: `Welcome to ${BUSINESS.claim}`,
+  lines: ['Regain control of your finances.', 'Restore your credit standing.'],
+  lede: 'Truemarc provides compliant, confidential debt solutions that help South Africans clear adverse listings, exit debt review and rebuild a healthy credit profile.',
 }
+
+/** About Truemarc (client wording, lightly edited; the "guarantee" sentence is softened, see the PR). */
+export const ABOUT = {
+  title: ['Ethical. Transparent.', 'Results-driven.'],
+  paras: [
+    'Truemarc is a professional debt solutions consultancy committed to ethical, transparent and results-driven service. Our goal is to restore your creditworthiness so you can take part in the lending market again.',
+    'We assist clients who are under debt review, listed for defaults, or affected by judgments to understand their options and take structured steps towards financial recovery.',
+  ],
+  approach: [
+    { title: 'Assess your profile', body: 'We look at exactly what is listed against your name.' },
+    { title: 'Explain your rights', body: 'You learn what the law allows, in plain language.' },
+    { title: 'Implement a lawful solution', body: 'Tailored to your circumstances, step by step.' },
+  ],
+}
+
+/** The four headline services (client wording). Slugs must exist in SERVICES. */
+export const FEATURED_SERVICES = [
+  { slug: 'debt-review', icon: 'Scale', name: 'Debt review removal', body: 'Lawful removal from debt review for clients who are no longer over-indebted or who meet the requirements for exit.' },
+  { slug: 'default-judgment-removal', icon: 'FileX2', name: 'Default listings', body: 'Assistance with paid-up and disputed defaults, including clearance and updating of your credit record.' },
+  { slug: 'default-judgment-removal', icon: 'Gavel', name: 'Judgment removal', body: 'Guidance and support for the rescission and removal of judgments, subject to legal requirements.' },
+  { slug: 'credit-profile-management', icon: 'TrendingUp', name: 'Credit profile restoration', body: 'A structured process to rebuild and maintain a positive credit standing.' },
+] as const
+
+/** The rest of the flyer's list, shown as smaller links under the featured four. */
+export const MORE_SERVICES = ['bad-payment-profile', 'trace-alert-removal', 'admin-order-rescission', 'fraud-listing-removal'] as const
 
 export const FACTS = [
   { big: `Since ${BUSINESS.founded}`, small: 'Over 10 years of credit repair' },

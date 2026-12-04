@@ -100,7 +100,7 @@ call/WhatsApp, and **Download CSV**. Problems are logged to `~/truemarc_app/stor
 ## Icons and link previews
 
 Sources live in `scripts/icons/` (`favicon.svg`, `icon.html`, `share.html`). `npm run icons` (needs Google Chrome and
-Python with Pillow) renders `public/favicon.ico`, `public/icons/*` and `public/img/share-2026-11.jpg`, plus
+Python with Pillow) renders `public/favicon.ico`, `public/icons/*` and `public/img/share-2026-12.jpg`, plus
 `scripts/icons/contact-sheet.png` to eyeball the 16px favicon. When you change the share image, give it a new name
 (`SHARE_NAME=share-2027-03.jpg npm run icons`) and update `SHARE_IMAGE` in `src/components/Seo.tsx` and the og:image
 tags in `index.html`: WhatsApp and Facebook cache previews per image URL. When you change the icons, bump the
